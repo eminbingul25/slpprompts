@@ -1,0 +1,1886 @@
+[
+  {
+    "id": "be-blueprint",
+    "baslik": "Teknik Çizim (Blueprint)",
+    "kategori": "baski-efekt",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "blueprint",
+      "teknik çizim",
+      "çizgi"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/baski-efekt/blueprint.md",
+    "prompt": "Redraw the attached subject as a technical blueprint. Keep its proportions and pose. Thin {{CIZGI_RENGI}} line drawing on a {{ZEMIN}} background, with construction lines, section hatching, dimension arrows and small annotation labels (they do not need to be readable). A faint measurement grid behind. Orthographic front view, centered, engineering drawing style, crisp vector-like lines.",
+    "ozet": "Konuyu ölçü oklu mühendislik çizimine çevirir.",
+    "degiskenler": [
+      {
+        "ad": "CIZGI_RENGI",
+        "varsayilan": "white",
+        "aciklama": "Çizgi rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "Prussian blue",
+        "aciklama": "Arka plan"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": [
+      {
+        "etiket": "Patlatılmış",
+        "metin": "exploded view, parts separated along an axis"
+      }
+    ]
+  },
+  {
+    "id": "be-crt-fosfor",
+    "baslik": "CRT Fosfor Ekran",
+    "kategori": "baski-efekt",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "crt",
+      "ekran",
+      "retro",
+      "teknoloji"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/baski-efekt/crt-fosfor.md",
+    "prompt": "Show the attached image as if displayed on an old monochrome CRT monitor, filling the frame edge to edge. Keep the composition. Glowing {{FOSFOR}} phosphor on black, horizontal scanlines, slight bloom around bright areas, subtle barrel curvature and vignette in the corners, faint flicker banding. No monitor bezel visible. Retro computing aesthetic, high detail.",
+    "ozet": "Eski tek renkli monitörde görüntülenmiş gibi.",
+    "degiskenler": [
+      {
+        "ad": "FOSFOR",
+        "varsayilan": "amber",
+        "aciklama": "Fosfor rengi (amber, green, white)"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "be-fotokopi",
+    "baslik": "Fotokopi",
+    "kategori": "baski-efekt",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "fotokopi",
+      "zine",
+      "punk",
+      "grunge"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/baski-efekt/fotokopi.md",
+    "prompt": "Re-render the attached image as a gritty black-and-white photocopy, degraded over several generations. Keep the composition. Crushed blacks, blown-out highlights, toner speckles, streaks from dirty glass, slightly skewed edges and a hard shadow line along one side. Printed on {{KAGIT_RENGI}} paper. Flat scan, full frame, zine / punk flyer aesthetic.",
+    "ozet": "Defalarca çoğaltılmış, kirli, sert kontrastlı fotokopi.",
+    "degiskenler": [
+      {
+        "ad": "KAGIT_RENGI",
+        "varsayilan": "cheap white copy",
+        "aciklama": "Kağıt türü / rengi"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": [
+      {
+        "etiket": "Renkli kağıt",
+        "metin": "printed on fluorescent yellow paper"
+      }
+    ]
+  },
+  {
+    "id": "be-glitch",
+    "baslik": "Veri Bozulması (Glitch)",
+    "kategori": "baski-efekt",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "glitch",
+      "dijital",
+      "bozulma"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/baski-efekt/glitch.md",
+    "prompt": "Apply a data-corruption glitch effect to the attached image. Keep the overall composition recognizable. Horizontal slice displacement in random bands, an RGB channel split of a few pixels, blocky compression artifacts and smeared pixel-sort streaks running {{YON}}, affecting about {{YOGUNLUK}} of the image; the rest stays clean. Digital screen aesthetic, full frame, sharp.",
+    "ozet": "Kontrollü dijital bozulma: kayma, kanal ayrışması, piksel sürüklenmesi.",
+    "degiskenler": [
+      {
+        "ad": "YON",
+        "varsayilan": "vertically",
+        "aciklama": "Piksel sürüklenme yönü"
+      },
+      {
+        "ad": "YOGUNLUK",
+        "varsayilan": "30%",
+        "aciklama": "Bozulan alan oranı"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "be-halftone-nokta",
+    "baslik": "Halftone Nokta",
+    "kategori": "baski-efekt",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "halftone",
+      "baskı",
+      "retro"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/baski-efekt/halftone-nokta.md",
+    "prompt": "Re-render the attached image as a halftone print. Keep the composition and subject exactly. Convert all tones into round halftone dots on a {{IZGARA}} grid angled at 45 degrees; dark areas with large merging dots, highlights with tiny dots. Two colors only: {{ANA_RENK}} ink on {{KAGIT_RENGI}} paper. Slight ink spread and imperfect registration at the dot edges. Flat front view, full frame, no extra elements. Crisp, high resolution.",
+    "ozet": "Tonları yuvarlak baskı noktalarına çeviren iki renkli efekt.",
+    "degiskenler": [
+      {
+        "ad": "IZGARA",
+        "varsayilan": "coarse, clearly visible",
+        "aciklama": "Nokta ızgarasının sıklığı"
+      },
+      {
+        "ad": "ANA_RENK",
+        "varsayilan": "signal orange (#FF4D00)",
+        "aciklama": "Objenin ana rengi"
+      },
+      {
+        "ad": "KAGIT_RENGI",
+        "varsayilan": "off-white",
+        "aciklama": "Kağıt rengi"
+      }
+    ],
+    "ipuclari": [
+      "Portre ve ürün fotoğraflarında en iyi sonuç; detaylı manzaralarda ızgarayı sıklaştır."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "CMYK",
+        "metin": "four-color CMYK halftone with rosette pattern"
+      },
+      {
+        "etiket": "Çizgi",
+        "metin": "line screen instead of dots"
+      }
+    ]
+  },
+  {
+    "id": "be-risograf",
+    "baslik": "Risograf",
+    "kategori": "baski-efekt",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "risograf",
+      "baskı",
+      "zine"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/baski-efekt/risograf.md",
+    "prompt": "Re-render the attached image as a two-color risograph print. Keep the composition exactly. Separate the tones into {{RENK_1}} and {{RENK_2}} layers, each with a grainy stochastic texture; the layers are slightly misregistered (1-2 mm offset), creating an overprint color where they overlap. Uneven ink coverage, faint drum marks, soft paper tooth on {{KAGIT_RENGI}} stock. Flat scan, full frame.",
+    "ozet": "İki renkli, kayık baskılı, grenli risograf görünümü.",
+    "degiskenler": [
+      {
+        "ad": "RENK_1",
+        "varsayilan": "fluorescent pink",
+        "aciklama": "Birinci mürekkep"
+      },
+      {
+        "ad": "RENK_2",
+        "varsayilan": "teal",
+        "aciklama": "İkinci mürekkep"
+      },
+      {
+        "ad": "KAGIT_RENGI",
+        "varsayilan": "natural cream",
+        "aciklama": "Kağıt rengi"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "be-serigrafi-stencil",
+    "baslik": "Serigrafi Stencil",
+    "kategori": "baski-efekt",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "serigrafi",
+      "posterize",
+      "baskı"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/baski-efekt/serigrafi-stencil.md",
+    "prompt": "Re-render the attached image as a {{KAT}}-layer screenprint. Keep the subject and composition. Simplify everything into flat posterized shapes with no gradients, using the colors {{RENKLER}}. Thick opaque ink with slight edge bleed, small pinholes, uneven squeegee texture and minor misregistration between layers. On {{KAGIT_RENGI}} poster paper, flat front view.",
+    "ozet": "Düz renk katmanlarına indirgenmiş elle baskı görünümü.",
+    "degiskenler": [
+      {
+        "ad": "KAT",
+        "varsayilan": "3",
+        "aciklama": "Renk katmanı sayısı"
+      },
+      {
+        "ad": "RENKLER",
+        "varsayilan": "black, signal red and cream",
+        "aciklama": "Kullanılacak renkler"
+      },
+      {
+        "ad": "KAGIT_RENGI",
+        "varsayilan": "cream",
+        "aciklama": "Kağıt rengi"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "be-tek-bit-dither",
+    "baslik": "1-Bit Dither",
+    "kategori": "baski-efekt",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "piksel",
+      "dither",
+      "dijital",
+      "retro"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/baski-efekt/tek-bit-dither.md",
+    "prompt": "Convert the attached image into a 1-bit dithered graphic. Keep the subject and composition. Only two colors: {{ON_RENK}} pixels on a {{ZEMIN}} background, no grey values. Express gradients with an ordered Bayer dither pattern; visible square pixels at a low resolution of about {{GENISLIK}} pixels wide, scaled up with hard edges. Flat, full frame, no blur.",
+    "ozet": "Gri ton olmadan, sadece iki renkli piksel deseni.",
+    "degiskenler": [
+      {
+        "ad": "ON_RENK",
+        "varsayilan": "pure white",
+        "aciklama": "Piksel rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "pure black",
+        "aciklama": "Arka plan"
+      },
+      {
+        "ad": "GENISLIK",
+        "varsayilan": "320",
+        "aciklama": "Sanal çözünürlük (küçük = daha iri piksel)"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": [
+      {
+        "etiket": "Organik",
+        "metin": "error-diffusion dithering instead of ordered"
+      }
+    ]
+  },
+  {
+    "id": "dg-cam-piksel-ikon",
+    "baslik": "Cam Piksel İkon",
+    "kategori": "dijital-grafik",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "ikon",
+      "piksel",
+      "cam",
+      "arayüz"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/dijital-grafik/cam-piksel-ikon.md",
+    "prompt": "Recreate the attached icon as a 3D pixel-art icon built from small glass cubes. Keep the icon's pixel layout and colors; every pixel is a separate {{KUP}} glass cube with slightly rounded edges, tinted in the original color, aligned on a tight grid. Light refracts through the cubes and casts soft colored shadows on the surface. The icon is centered on a {{ZEMIN}} background, front view with a slight three-quarter tilt. Soft studio lighting, clean UI-asset render, 2K.",
+    "ozet": "Piksel ikonun her pikselini küçük bir cam küpe çevirir.",
+    "degiskenler": [
+      {
+        "ad": "KUP",
+        "varsayilan": "semi-transparent frosted",
+        "aciklama": "Küplerin cam tipi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Girdi olarak 16x16 ya da 32x32 piksel bir ikon ver; detaylı logolarda grid dağılır."
+    ],
+    "varyasyonlar": []
+  },
+  {
+    "id": "dg-gradyan",
+    "baslik": "Yumuşak Gradyan",
+    "kategori": "dijital-grafik",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "gradyan",
+      "soyut",
+      "afiş",
+      "arka plan"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/dijital-grafik/gradyan.md",
+    "prompt": "Re-render the attached image as a soft gradient abstraction. Keep the main shapes and composition only as blurred color fields. Smooth, heavily blurred gradients in {{RENKLER}}, subtle film grain over the whole image, soft glowing edges and no hard lines. Dreamy, ambient poster look, full frame.",
+    "ozet": "Görseli bulanık, grenli renk alanlarına çeviren soyut gradyan.",
+    "degiskenler": [
+      {
+        "ad": "RENKLER",
+        "varsayilan": "electric blue, warm orange and soft pink",
+        "aciklama": "Gradyan renkleri"
+      }
+    ],
+    "ipuclari": [
+      "Sunum arka planı ve afiş zemini olarak da kullanılabilir."
+    ],
+    "varyasyonlar": []
+  },
+  {
+    "id": "dg-low-poly",
+    "baslik": "Low-Poly 3D",
+    "kategori": "dijital-grafik",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "low-poly",
+      "3D",
+      "retro oyun"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/dijital-grafik/low-poly.md",
+    "prompt": "Re-render the attached subject as a low-poly 3D model. Keep the subject's pose, proportions and colors. Flat-shaded triangular facets, about {{POLIGON}} polygons in total, visible hard edges, each facet a single solid color. Simple matte material, no textures. Centered on a {{ZEMIN}} background, three-quarter view. Soft directional light from the upper left so each facet reads as a different shade. Clean retro game-asset render, 2K.",
+    "ozet": "Konuyu düz gölgeli, üçgen yüzeyli düşük poligon modele çevirir.",
+    "degiskenler": [
+      {
+        "ad": "POLIGON",
+        "varsayilan": "300",
+        "aciklama": "Poligon sayısı (az = daha kaba)"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "dg-paint-cizim",
+    "baslik": "Eski Paint Çizimi",
+    "kategori": "dijital-grafik",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "piksel",
+      "naif",
+      "retro",
+      "eğlenceli"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/dijital-grafik/paint-cizim.md",
+    "prompt": "Redraw the attached image as if it were made in an old default desktop paint program with a mouse. Keep the subject and composition recognizable. Wobbly hand-drawn pixel lines, flat bucket-fill colors from a basic {{PALET}} palette, aliased jagged edges, small fill leaks through gaps, a simple spray-can texture in a few areas. No gradients, no anti-aliasing. White canvas, full frame, naive and charming.",
+    "ozet": "Eski bir boyama programında fareyle çizilmiş gibi naif görünüm.",
+    "degiskenler": [
+      {
+        "ad": "PALET",
+        "varsayilan": "16-color",
+        "aciklama": "Renk paleti"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "dy-afis-yapistirma",
+    "baslik": "Sokak Afişi Yapıştırma",
+    "kategori": "doku-yuzey",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "kağıt",
+      "sokak",
+      "afiş",
+      "doku"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/doku-yuzey/afis-yapistirma.md",
+    "prompt": "Give the attached artwork the look of a street poster pasted up with wheatpaste, keeping its design, colors and layout exactly. The poster is pasted onto a {{YUZEY}}: paper soaked with glue, wrinkled in soft diagonal waves, the wall texture faintly showing through, small air pockets and a torn lower corner. Slight color fading from the sun. Flat front view, artwork centered with a thin margin of wall visible. Natural overcast light, documentary realism, 2K.",
+    "ozet": "Tutkalla duvara yapıştırılmış, dalgalanmış sokak afişi.",
+    "degiskenler": [
+      {
+        "ad": "YUZEY",
+        "varsayilan": "rough plaster wall",
+        "aciklama": "Afişin yapıştığı yüzey"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": [
+      {
+        "etiket": "Katmanlı",
+        "metin": "pasted over older torn posters"
+      }
+    ]
+  },
+  {
+    "id": "dy-burusuk-kagit",
+    "baslik": "Buruşturulup Açılmış Kağıt",
+    "kategori": "doku-yuzey",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "kağıt",
+      "buruşuk",
+      "doku"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/doku-yuzey/burusuk-kagit.md",
+    "prompt": "Show the attached artwork printed on paper that was crumpled into a ball and then flattened again. The design, colors and layout stay intact and readable. A dense network of sharp creases, small soft shadows in the folds, whitened ink cracks along the ridges. The sheet lies flat on a {{ZEMIN}} surface, top-down view, edges slightly lifted. Soft raking light from the left to reveal the creases. High detail, 2K.",
+    "ozet": "Top yapılıp yeniden düzeltilmiş kağıt; yoğun kırışıklar.",
+    "degiskenler": [
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": [
+      {
+        "etiket": "Hafif",
+        "metin": "only a few soft folds, folded in quarters"
+      }
+    ]
+  },
+  {
+    "id": "dy-holografik-folyo",
+    "baslik": "Holografik Folyo",
+    "kategori": "doku-yuzey",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "holografik",
+      "folyo",
+      "y2k",
+      "doku"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/doku-yuzey/holografik-folyo.md",
+    "prompt": "Print the attached artwork on holographic foil paper, keeping the design and layout exactly. Rainbow iridescent shimmer shifts across {{FOLYO_ALANI}}, with a fine linear diffraction pattern. The sheet lies flat with a gentle curl on one edge catching a bright highlight. Front view, centered on a {{ZEMIN}} background. Hard studio light to make the foil sparkle. High detail, 2K.",
+    "ozet": "Gökkuşağı yansımalı, kırınım desenli folyo baskı.",
+    "degiskenler": [
+      {
+        "ad": "FOLYO_ALANI",
+        "varsayilan": "the unprinted areas (printed areas stay opaque)",
+        "aciklama": "Folyonun görüneceği yer"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "dy-karton-baski",
+    "baslik": "Oluklu Karton Baskı",
+    "kategori": "doku-yuzey",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "karton",
+      "ambalaj",
+      "doku"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/doku-yuzey/karton-baski.md",
+    "prompt": "Print the attached artwork directly onto corrugated cardboard, keeping the design exactly. Ink partially absorbed with uneven coverage, flute lines faintly visible through the print, slightly rough cut edges showing the corrugation. The board lies flat on a {{ZEMIN}} surface, front view. Soft daylight. Raw, tactile packaging aesthetic, 2K.",
+    "ozet": "Doğrudan oluklu kartona basılmış ham baskı.",
+    "degiskenler": [
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "dy-plastik-kilif",
+    "baslik": "Şeffaf Plastik Kılıf",
+    "kategori": "doku-yuzey",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "plastik",
+      "kılıf",
+      "parlak"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/doku-yuzey/plastik-kilif.md",
+    "prompt": "Show the attached artwork as a print sealed inside a clear plastic sleeve, keeping the design exactly. Thin glossy polypropylene with soft wrinkles, a folded-over opening edge, scattered specular reflections and a slight haze where the plastic lifts away from the print. Flat on a {{ZEMIN}} surface, top-down view, centered. A hard single light source to create strong highlights on the plastic. 2K.",
+    "ozet": "Buruşuk, parlak şeffaf kılıf içinde baskı.",
+    "degiskenler": [
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "dy-yirtik-kenar",
+    "baslik": "Yırtık Kenar",
+    "kategori": "doku-yuzey",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "kağıt",
+      "yırtık",
+      "kolaj"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/doku-yuzey/yirtik-kenar.md",
+    "prompt": "Show the attached artwork printed on a sheet of {{KAGIT_TURU}} with a torn edge along the {{KENAR}}. Keep the design exactly. A rough fibrous tear revealing the white paper core, layered over a {{ZEMIN}} background with a soft drop shadow under the torn flap. Flat front view, centered. Soft studio light, macro-level paper detail, 2K.",
+    "ozet": "Lifli yırtık kenarlı kalın kağıt, altında gölge.",
+    "degiskenler": [
+      {
+        "ad": "KAGIT_TURU",
+        "varsayilan": "thick matte poster paper",
+        "aciklama": "Kağıt"
+      },
+      {
+        "ad": "KENAR",
+        "varsayilan": "right side",
+        "aciklama": "Yırtılan kenar"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "is-arka-isik-hale",
+    "baslik": "Arka Işık Halesi",
+    "kategori": "isik-render",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "ışık",
+      "dramatik",
+      "ürün"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/isik-render/arka-isik-hale.md",
+    "prompt": "Relight the attached product photo with a dramatic backlight. Keep the product, its shape, colors, labels and the camera angle exactly; change only the lighting and background. Place a strong {{ISIK_RENGI}} light directly behind the product, creating a glowing halo and a bright rim along its silhouette, while the front falls into soft shadow with just enough fill to keep details visible. {{ZEMIN}} background with a radial glow behind the object. Cinematic, high contrast, 2K.",
+    "ozet": "Ürünün arkasından güçlü ışık; parlayan hale ve kenar ışığı.",
+    "degiskenler": [
+      {
+        "ad": "ISIK_RENGI",
+        "varsayilan": "warm white",
+        "aciklama": "Arka ışığın rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "is-neon-yansima",
+    "baslik": "Neon Yansıma",
+    "kategori": "isik-render",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "ışık",
+      "neon",
+      "gece",
+      "siberpunk"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/isik-render/neon-yansima.md",
+    "prompt": "Relight the attached product photo with colored neon lighting. Keep the product, its labels and the angle exactly. {{RENK_1}} light from the left and {{RENK_2}} light from the right, mixing on the front surfaces, with colored reflections on glossy parts. Dark {{ZEMIN}} background with a faint haze, and a glossy reflective floor showing a soft mirror image. Night-time advertising mood, 2K.",
+    "ozet": "İki renkli neon ışık, parlak zeminde yansıma.",
+    "degiskenler": [
+      {
+        "ad": "RENK_1",
+        "varsayilan": "hot pink",
+        "aciklama": "Sol ışık"
+      },
+      {
+        "ad": "RENK_2",
+        "varsayilan": "electric cyan",
+        "aciklama": "Sağ ışık"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "is-pencere-golgesi",
+    "baslik": "Pencere Gölgesi",
+    "kategori": "isik-render",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "ışık",
+      "gün ışığı",
+      "lifestyle"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/isik-render/pencere-golgesi.md",
+    "prompt": "Relight the attached product photo with warm late-afternoon sun coming through a window. Keep the product, its colors and the angle exactly. A sharp {{GOLGE}} shadow pattern falls across the product and the surface; warm golden sunlight, cool soft shadows. Background: a plain {{ZEMIN}} wall. Calm lifestyle mood, natural realism, 2K.",
+    "ozet": "Pencereden süzülen ikindi güneşi ve sert gölge deseni.",
+    "degiskenler": [
+      {
+        "ad": "GOLGE",
+        "varsayilan": "window-frame grid",
+        "aciklama": "Gölge deseni (ör. palm leaves, blinds)"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "warm beige plaster",
+        "aciklama": "Duvar"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "is-sert-flas",
+    "baslik": "Sert Flaş",
+    "kategori": "isik-render",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "ışık",
+      "flaş",
+      "editoryal",
+      "moda"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/isik-render/sert-flas.md",
+    "prompt": "Relight the attached product photo as a direct on-camera flash snapshot. Keep the product, its colors, labels and the angle exactly. Hard frontal flash, a crisp dark shadow cast directly behind and slightly below the object, bright specular hotspots, slightly blown highlights and darker falloff towards the edges. Background: {{ZEMIN}}. Raw editorial snapshot look, 2K.",
+    "ozet": "Doğrudan flaşla çekilmiş editoryal enstantane hissi.",
+    "degiskenler": [
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "plain off-white wall",
+        "aciklama": "Arka plan"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "is-softbox-urun",
+    "baslik": "Stüdyo Softbox",
+    "kategori": "isik-render",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "kaynak",
+    "etiketler": [
+      "ışık",
+      "stüdyo",
+      "e-ticaret"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/isik-render/softbox-urun.md",
+    "prompt": "Relight the attached product photo in a clean commercial studio setup. Keep the product, its colors, labels and the angle exactly. A large softbox key light from the {{YON}}, white bounce fill on the opposite side, two thin strip lights for edge highlights. Seamless {{ZEMIN}} backdrop with a gentle gradient, soft natural contact shadow. Even, flattering e-commerce lighting, 2K.",
+    "ozet": "Temiz, eşit, e-ticarete hazır stüdyo ışığı.",
+    "degiskenler": [
+      {
+        "ad": "YON",
+        "varsayilan": "upper left",
+        "aciklama": "Ana ışığın yönü"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "light grey",
+        "aciklama": "Fon rengi"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "mz-buzlu-cam",
+    "baslik": "Buzlu Cam",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "cam",
+      "premium",
+      "3D logo"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/buzlu-cam.md",
+    "prompt": "Recreate the attached logo as a thick piece of frosted glass. Exact silhouette and proportions, about 2 cm thick, polished clear edges with frosted faces. Light passes through and refracts, the edges catch bright {{ISIK_RENGI}} highlights. Backlit from behind with a soft gradient, on a {{ZEMIN}} background, front view with a slight tilt. A soft caustic glow on the surface below. Minimal premium 3D render, 2K.",
+    "ozet": "Arkadan ışıklı, kenarları parlayan kalın buzlu cam blok.",
+    "degiskenler": [
+      {
+        "ad": "ISIK_RENGI",
+        "varsayilan": "cool white",
+        "aciklama": "Kenar ışığının rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Koyu zemin cam kenarlarını daha belirgin yapar."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Renkli cam",
+        "metin": "tinted amber glass"
+      }
+    ]
+  },
+  {
+    "id": "mz-dikenli-tel-krom",
+    "baslik": "Dikenli Telli Krom",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "krom",
+      "dikenli tel",
+      "agresif",
+      "3D logo"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/dikenli-tel-krom.md",
+    "prompt": "Turn the attached logo into a polished chrome 3D object tightly wrapped in {{TEL}} barbed wire. Keep the logo's silhouette and letterforms readable under the wire; the wire coils around the shape several times in uneven loops, twisted double strands with sharp four-point barbs, some barbs pressing into the surface and leaving small dents. Mirror chrome reflecting a dark studio. The object floats centered on a {{ZEMIN}} background, front view with a slight tilt. Hard key light from above with crisp specular highlights on both wire and body. High-detail 3D render, 2K.",
+    "ozet": "Krom objenin etrafına sıkıca sarılmış dikenli tel; sert, agresif görünüm.",
+    "degiskenler": [
+      {
+        "ad": "TEL",
+        "varsayilan": "chrome",
+        "aciklama": "Telin malzemesi (ör. rusty steel, black matte)"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Logo yerine küre ya da top gibi basit bir formla dene: `a chrome sphere wrapped in…`."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Renkli gövde",
+        "metin": "glossy yellow plastic body instead of chrome"
+      }
+    ]
+  },
+  {
+    "id": "mz-elmas-mucevher",
+    "baslik": "Elmas Mücevher",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "mücevher",
+      "elmas",
+      "lüks",
+      "3D logo"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/elmas-mucevher.md",
+    "prompt": "Turn the attached logo into a piece of fine jewelry: {{METAL}} fully set with pave diamonds. Keep the silhouette and letterforms exact; tiny round brilliant-cut stones in tight rows following the shape, each held by small prongs, with a polished metal rim along the outline. Strong dispersion sparkle and rainbow fire in the stones. Floating centered on a {{ZEMIN}} background, front view with a slight tilt. Jewelry-studio lighting: small hard lights for sparkle, soft fill. Macro luxury product render, 2K.",
+    "ozet": "Logoyu tamamen pırlanta taşlı bir mücevhere çevirir.",
+    "degiskenler": [
+      {
+        "ad": "METAL",
+        "varsayilan": "white gold",
+        "aciklama": "Metal (ör. yellow gold, rose gold)"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": [
+      {
+        "etiket": "Renkli taş",
+        "metin": "set with emeralds instead of diamonds"
+      },
+      {
+        "etiket": "Kolye",
+        "metin": "hanging on a thin chain"
+      }
+    ]
+  },
+  {
+    "id": "mz-gokkusagi-metal",
+    "baslik": "Gökkuşağı Metal",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "metal",
+      "iridesan",
+      "y2k",
+      "3D logo"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/gokkusagi-metal.md",
+    "prompt": "Turn the attached logo into a solid 3D object made of iridescent anodized titanium. Keep the logo's exact silhouette, proportions and letterforms; rounded bevelled edges and a moderate thickness. The surface shifts through {{RENK_GECISI}} heat-tint colors depending on the viewing angle, with a fine brushed grain and sharp mirror highlights along the edges. Floating centered, turned about 20 degrees, on a {{ZEMIN}} background. Dark studio with soft overhead light and two side strip lights that bring out the color shift. Realistic 3D render, 2K.",
+    "ozet": "Açıya göre renk değiştiren, ısıl renkli anodize titanyum.",
+    "degiskenler": [
+      {
+        "ad": "RENK_GECISI",
+        "varsayilan": "violet, blue, gold and magenta",
+        "aciklama": "Renk geçişi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Figür ya da oyuncak gibi dolu formlarda da çalışır: `Turn the attached figure into…` diye başla."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Dikenli tel ekle",
+        "metin": "wrapped in iridescent barbed wire"
+      }
+    ]
+  },
+  {
+    "id": "mz-jelibon",
+    "baslik": "Jelibon",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "gıda",
+      "şeker",
+      "eğlenceli"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/jelibon.md",
+    "prompt": "Transform the attached logo into a translucent gummy candy in {{ANA_RENK}}. Keep the exact outline; soft rounded edges, a slightly uneven surface with a light sugar dusting on top. Light glows through the thinner parts, a few tiny air bubbles trapped inside. The candy lies on a {{ZEMIN}} surface, seen from 30 degrees above, centered. Soft diffused light from above. Macro food-photography realism, shallow depth of field, 2K.",
+    "ozet": "Yarı saydam, şeker tozlu jelibon dokusu.",
+    "degiskenler": [
+      {
+        "ad": "ANA_RENK",
+        "varsayilan": "signal orange (#FF4D00)",
+        "aciklama": "Objenin ana rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Şekersiz, parlak versiyon için `glossy, no sugar coating` yaz."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Ekşi",
+        "metin": "coated in coarse sour sugar crystals"
+      }
+    ]
+  },
+  {
+    "id": "mz-kazinmis-tilsim",
+    "baslik": "Gümüş Tılsım",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "gümüş",
+      "takı",
+      "kabartma",
+      "3D logo"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/kazinmis-tilsim.md",
+    "prompt": "Turn the attached logo into a small sterling silver charm pendant with the design engraved and raised in relief. Keep the design's lines and proportions exact. A rounded outer shape that follows the logo, polished raised areas and darker oxidized recesses that make the engraving readable, with a small jump ring at the top. Slightly worn, hand-polished look. The charm is centered on a flat {{ZEMIN}} background, front view. Soft studio light with a crisp highlight along the raised edges. Macro product photography, 2K.",
+    "ozet": "Tasarımın kabartma olarak işlendiği küçük gümüş kolye ucu.",
+    "degiskenler": [
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "solid deep red (#C1121F)",
+        "aciklama": "Arka plan"
+      }
+    ],
+    "ipuclari": [
+      "Düz, doygun bir renkli zemin gümüşü daha iyi öne çıkarır."
+    ],
+    "varyasyonlar": []
+  },
+  {
+    "id": "mz-krom-sivi-metal",
+    "baslik": "Sıvı Krom",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "krom",
+      "metal",
+      "3D logo",
+      "y2k"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/krom-sivi-metal.md",
+    "prompt": "Turn the attached logo into a solid 3D object made of liquid chrome. Keep the logo's exact silhouette, proportions and letterforms; extrude it to a rounded, slightly inflated thickness with soft bevelled edges. Mirror-polished chrome with a smooth liquid flow across the surface, reflecting a {{YANSIMA}}. The object floats centered, turned 15 degrees, on a {{ZEMIN}} background. High-contrast studio lighting with strong specular highlights and deep black reflections. Realistic 3D render, 2K.",
+    "ozet": "Logoyu ayna gibi parlayan, akışkan yüzeyli krom bir objeye çevirir.",
+    "degiskenler": [
+      {
+        "ad": "YANSIMA",
+        "varsayilan": "dark studio with two white strip lights",
+        "aciklama": "Kromun yansıttığı ortam"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Renkli krom için yansımaya renk ver: `reflecting a magenta and cyan gradient sky`."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Dikenli",
+        "metin": "with sharp tribal spikes growing from the edges"
+      }
+    ]
+  },
+  {
+    "id": "mz-mermer-oyma",
+    "baslik": "Mermer Oyma",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "taş",
+      "mermer",
+      "lüks",
+      "heykel"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/mermer-oyma.md",
+    "prompt": "Carve the attached logo out of a single block of {{TAS}}. Keep the exact silhouette and proportions; about 3 cm deep, crisp chiselled edges with tiny chips, natural veining flowing across the surface. Polished front face, honed sides. Standing upright on a {{ZEMIN}} plinth, three-quarter view at 20 degrees. Raking side light that reveals the carved depth, soft shadow. Museum-object realism, 2K.",
+    "ozet": "Tek blok taştan oyulmuş, damarlı obje.",
+    "degiskenler": [
+      {
+        "ad": "TAS",
+        "varsayilan": "white Carrara marble with grey veins",
+        "aciklama": "Taş türü"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": [
+      {
+        "etiket": "Siyah mermer",
+        "metin": "black Marquina marble with white veins"
+      },
+      {
+        "etiket": "Traverten",
+        "metin": "porous travertine"
+      }
+    ]
+  },
+  {
+    "id": "mz-orgu-yun",
+    "baslik": "Örgü Yün",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "örgü",
+      "tekstil",
+      "el yapımı"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/orgu-yun.md",
+    "prompt": "Recreate the attached logo as a hand-knitted object in chunky {{ANA_RENK}} wool. Keep the outline and letters readable; visible stitch rows that follow the shape, soft fuzzy fibers, slightly irregular handmade tension. Stuffed, cushion-like volume. Lying flat on a {{ZEMIN}} surface, top-down view, centered. Soft natural window light. Cozy craft product shot, 2K.",
+    "ozet": "Elde örülmüş kalın yün, el yapımı his.",
+    "degiskenler": [
+      {
+        "ad": "ANA_RENK",
+        "varsayilan": "signal orange (#FF4D00)",
+        "aciklama": "Objenin ana rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": [
+      {
+        "etiket": "İki renk",
+        "metin": "two-color jacquard knit pattern"
+      }
+    ]
+  },
+  {
+    "id": "mz-pelus-kurk",
+    "baslik": "Peluş Kürk",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "peluş",
+      "tekstil",
+      "sıcak"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/pelus-kurk.md",
+    "prompt": "Turn the attached logo into a soft plush object covered in {{ANA_RENK}} faux fur. Keep the silhouette and letterforms recognizable; medium-length fibers follow the curvature of the shape and get fluffier along the edges. Puffy, stuffed volume. Centered, front view, resting on a {{ZEMIN}} background. Warm soft key light and a gentle rim light that defines the fur outline. Tactile 3D render, 2K.",
+    "ozet": "Yumuşak, doldurulmuş, tüylü obje.",
+    "degiskenler": [
+      {
+        "ad": "ANA_RENK",
+        "varsayilan": "signal orange (#FF4D00)",
+        "aciklama": "Objenin ana rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Uzun tüy harfleri okunmaz yapar; yazı varsa `short dense fur` kullan."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Teddy",
+        "metin": "curly teddy-bear boucle fur"
+      }
+    ]
+  },
+  {
+    "id": "mz-seffaf-plastik",
+    "baslik": "Şeffaf Plastik",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "plastik",
+      "şeffaf",
+      "y2k",
+      "3D logo"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/seffaf-plastik.md",
+    "prompt": "Recreate the attached logo as a molded object in clear {{RENK}} transparent plastic, like a translucent toy or gadget casing. Exact silhouette, rounded edges, about 2 cm thick. Light refracts through it, the edges glow brighter, with subtle internal reflections and a tiny mold seam along the side. A few faint surface scuffs. Standing on a {{ZEMIN}} surface, front view with a slight tilt. Soft studio light from behind and above to show the translucency. Y2K product render, 2K.",
+    "ozet": "İçi görünen, renkli şeffaf kalıp plastik; Y2K cihaz kasası hissi.",
+    "degiskenler": [
+      {
+        "ad": "RENK",
+        "varsayilan": "smoky tinted",
+        "aciklama": "Plastiğin rengi (ör. ice blue, lime green)"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": []
+  },
+  {
+    "id": "mz-seramik-sir",
+    "baslik": "Sırlı Seramik",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "seramik",
+      "el yapımı",
+      "obje"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/seramik-sir.md",
+    "prompt": "Turn the attached logo into a glazed ceramic object. Exact silhouette, rounded edges, about 2 cm thick. {{SIR}} glaze pooling slightly thicker in the recesses, tiny pinholes and a hint of crackle. Bare unglazed clay visible along the base edge. Standing on a {{ZEMIN}} surface, front view with a slight tilt. Soft studio light with a single specular highlight. Handcrafted ceramic product shot, 2K.",
+    "ozet": "Sırı girintilerde biriken el yapımı seramik.",
+    "degiskenler": [
+      {
+        "ad": "SIR",
+        "varsayilan": "glossy cobalt blue",
+        "aciklama": "Sır rengi ve parlaklığı"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": [
+      {
+        "etiket": "Mat",
+        "metin": "matte speckled stoneware glaze"
+      }
+    ]
+  },
+  {
+    "id": "mz-simli-emaye-rozet",
+    "baslik": "Simli Emaye Rozet",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "rozet",
+      "pin",
+      "emaye",
+      "merch"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/simli-emaye-rozet.md",
+    "prompt": "Turn the attached logo into a hard-enamel metal badge. Keep the design, text and proportions exact. Raised {{METAL}} metal outlines separate the color areas; the recessed areas are filled with {{EMAYE}} enamel containing fine glitter flakes, with a glossy smooth surface. Thick bevelled edge with slight polish wear. The badge is centered, front view, on a {{ZEMIN}} background. Soft studio light with a sharp reflection across the enamel. Macro product shot, 2K.",
+    "ozet": "Metal kenarlı, simli emaye dolgulu sert rozet / pin.",
+    "degiskenler": [
+      {
+        "ad": "METAL",
+        "varsayilan": "polished chrome",
+        "aciklama": "Kenar metali"
+      },
+      {
+        "ad": "EMAYE",
+        "varsayilan": "teal glitter",
+        "aciklama": "Emaye rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [],
+    "varyasyonlar": [
+      {
+        "etiket": "Mat",
+        "metin": "soft enamel, matte finish, no glitter"
+      }
+    ]
+  },
+  {
+    "id": "mz-sisme-plastik",
+    "baslik": "Şişme Plastik",
+    "kategori": "malzeme-3d",
+    "tur": "donusum",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "şişme",
+      "plastik",
+      "oyuncak",
+      "3D logo"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/malzeme-3d/sisme-plastik.md",
+    "prompt": "Turn the attached logo into an inflatable object made of glossy {{ANA_RENK}} PVC, like a pool toy. Keep the exact silhouette and keep any letters readable; all edges puffed and rounded, with welded seams running along the outline and a small air valve on one side. Slight pressure wrinkles where shapes meet. Front view, object centered, resting softly on a {{ZEMIN}} surface. Bright soft studio light with glossy highlights. Playful 3D product render, 2K.",
+    "ozet": "Havuz oyuncağı gibi şişirilmiş, dikiş izli parlak PVC.",
+    "degiskenler": [
+      {
+        "ad": "ANA_RENK",
+        "varsayilan": "signal orange (#FF4D00)",
+        "aciklama": "Objenin ana rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "İnce yazılı logolarda harfler birbirine kaynayabilir; önce sadece amblemi dene."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Şeffaf",
+        "metin": "transparent tinted PVC with visible inner seams"
+      }
+    ]
+  },
+  {
+    "id": "mk-afis-duvar",
+    "baslik": "Duvarda Afiş",
+    "kategori": "mockup",
+    "tur": "mockup",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "afiş",
+      "poster",
+      "sokak",
+      "kampanya"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/mockup/afis-duvar.md",
+    "prompt": "Create a photorealistic mockup: the attached artwork printed as a {{AFIS_BOYU}} poster, pasted flat onto a {{DUVAR}} wall. Reproduce the artwork exactly - same layout, type, colors and proportions - filling the full poster area edge to edge. Thin uncoated poster paper with a faint paste sheen, slight bubbling near the corners, crisp printed edges. Straight-on frontal view, poster centered with generous wall space around it. Soft daylight from the upper left with gentle falloff across the wall. Muted, neutral wall tones so the print stays the hero. Photographic realism, 2K, sharp focus on the print.",
+    "ozet": "Tasarımı beton/sıva bir duvara yapıştırılmış büyük afiş olarak gösterir.",
+    "degiskenler": [
+      {
+        "ad": "AFIS_BOYU",
+        "varsayilan": "A2 portrait",
+        "aciklama": "Afiş boyutu ve yönü"
+      },
+      {
+        "ad": "DUVAR",
+        "varsayilan": "raw grey concrete",
+        "aciklama": "Duvar malzemesi"
+      }
+    ],
+    "ipuclari": [
+      "Tasarımın oranı A2'ye (1:1.41) ne kadar yakınsa aktarım o kadar temiz olur."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Seri afiş",
+        "metin": "three identical posters side by side in a row"
+      },
+      {
+        "etiket": "Gece",
+        "metin": "night, single street lamp from above"
+      }
+    ]
+  },
+  {
+    "id": "mk-bez-canta",
+    "baslik": "Kanvas Bez Çanta",
+    "kategori": "mockup",
+    "tur": "mockup",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "çanta",
+      "merch",
+      "tekstil"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/mockup/bez-canta.md",
+    "prompt": "Photorealistic mockup of a {{ANA_RENK}} heavy canvas tote bag hanging flat from a hook against a {{ZEMIN}} background. The attached artwork is screen printed on the front panel, centered, reproduced exactly - same shapes, type and proportions - scaled to about {{BASKI_BOYU}} of the panel width. Ink sits in the weave with slight texture, natural fabric folds near the handles. Straight-on view, bag centered, the whole bag in frame with even padding. Soft frontal studio light with a gentle top gradient. Clean, minimal editorial product shot, 2K.",
+    "ozet": "Askıda duran kanvas çantanın önüne serigrafi baskı.",
+    "degiskenler": [
+      {
+        "ad": "ANA_RENK",
+        "varsayilan": "signal orange (#FF4D00)",
+        "aciklama": "Objenin ana rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      },
+      {
+        "ad": "BASKI_BOYU",
+        "varsayilan": "60%",
+        "aciklama": "Baskının panel genişliğine oranı"
+      }
+    ],
+    "ipuclari": [
+      "Açık renk çantada koyu baskı, koyu çantada tek renk açık baskı daha gerçekçi durur."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Omuzda",
+        "metin": "carried on the shoulder of a person, cropped at chest"
+      }
+    ]
+  },
+  {
+    "id": "mk-billboard",
+    "baslik": "Yol Kenarı Billboard",
+    "kategori": "mockup",
+    "tur": "mockup",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "16:9",
+    "etiketler": [
+      "açık hava",
+      "billboard",
+      "kampanya"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/mockup/billboard.md",
+    "prompt": "Photorealistic mockup of a large roadside billboard (landscape, 3:1 board) showing the attached artwork, reproduced exactly and filling the whole board. Printed vinyl with faint seams between panels, steel frame with a catwalk below and two downlights mounted on top. {{ZAMAN}} sky, low urban skyline silhouette at the bottom of the frame. Low-angle view from street level, billboard occupying the upper two-thirds. Realistic outdoor advertising photograph, natural color, 2K.",
+    "ozet": "Sokak seviyesinden çekilmiş büyük reklam panosu.",
+    "degiskenler": [
+      {
+        "ad": "ZAMAN",
+        "varsayilan": "overcast dusk",
+        "aciklama": "Gökyüzü / saat"
+      }
+    ],
+    "ipuclari": [
+      "Tasarımı 3:1 yatay hazırla; dikey tasarımlar billboard'a sığdırılırken bozulur."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Gece ışıklı",
+        "metin": "night, downlights on, glowing print"
+      }
+    ]
+  },
+  {
+    "id": "mk-hoodie-sirt",
+    "baslik": "Hoodie Sırt Baskısı",
+    "kategori": "mockup",
+    "tur": "mockup",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "hoodie",
+      "giyim",
+      "merch"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/mockup/hoodie-sirt.md",
+    "prompt": "Photorealistic mockup: a {{ANA_RENK}} oversized heavyweight hoodie photographed from behind on an invisible mannequin, hood down, against a {{ZEMIN}} background. The attached artwork is printed large across the upper back, reproduced exactly, following the soft folds of the fabric without distorting the design. Brushed fleece cotton texture, ribbed cuffs and hem visible. Centered, the whole garment in frame, straight-on view. Soft key light from above, subtle rim light separating the garment from the background. Clean fashion e-commerce look, 2K.",
+    "ozet": "Görünmez mankende hoodie, sırtta büyük baskı.",
+    "degiskenler": [
+      {
+        "ad": "ANA_RENK",
+        "varsayilan": "signal orange (#FF4D00)",
+        "aciklama": "Objenin ana rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Ön göğüs logosu için `small chest print on the front, left side` ve `photographed from the front` yaz."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Puff baskı",
+        "metin": "raised puff-print ink"
+      },
+      {
+        "etiket": "Nakış",
+        "metin": "embroidered with visible thread texture"
+      }
+    ]
+  },
+  {
+    "id": "mk-icecek-kutusu",
+    "baslik": "Alüminyum İçecek Kutusu",
+    "kategori": "mockup",
+    "tur": "mockup",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "ambalaj",
+      "içecek",
+      "kutu"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/mockup/icecek-kutusu.md",
+    "prompt": "Photorealistic mockup of a 330 ml slim aluminum can with a {{ANA_RENK}} base coat, standing upright on a {{ZEMIN}} surface. The attached label artwork wraps around the can body, reproduced exactly and curving with the cylinder; the central part of the design faces the camera. Brushed aluminum top and bottom rims, {{BUGU}}. Straight-on eye-level view, can centered. Two softbox strip lights create vertical highlights on both sides. Glossy beverage advertising look, crisp detail, 2K.",
+    "ozet": "330 ml ince kutu, şerit ışıkla parlak reklam görünümü.",
+    "degiskenler": [
+      {
+        "ad": "ANA_RENK",
+        "varsayilan": "signal orange (#FF4D00)",
+        "aciklama": "Objenin ana rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      },
+      {
+        "ad": "BUGU",
+        "varsayilan": "fine condensation droplets",
+        "aciklama": "Yüzeydeki su damlaları (istemiyorsan `dry surface`)"
+      }
+    ],
+    "ipuclari": [
+      "Etiket tasarımını yatay açılım (yaklaşık 2.5:1) olarak hazırla."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Buzda",
+        "metin": "half buried in crushed ice"
+      },
+      {
+        "etiket": "Seri",
+        "metin": "three cans in different colorways"
+      }
+    ]
+  },
+  {
+    "id": "mk-kahve-bardagi",
+    "baslik": "Karton Kahve Bardağı",
+    "kategori": "mockup",
+    "tur": "mockup",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "ambalaj",
+      "kafe",
+      "bardak"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/mockup/kahve-bardagi.md",
+    "prompt": "Photorealistic mockup of a {{ANA_RENK}} double-wall paper coffee cup with a {{KAPAK}} plastic lid, standing on a {{ZEMIN}} surface. The attached design wraps around the cup body facing the camera, reproduced exactly and curving naturally with the cylinder. Matte paper finish with a faint seam line at the side. Eye-level view, slightly from above (10 degrees), cup centered. Soft window light from the left, gentle reflection on the lid, soft contact shadow. Minimal cafe product shot, 2K.",
+    "ozet": "Silindir yüzeye sarılan tasarım; kafe ve gıda markaları için.",
+    "degiskenler": [
+      {
+        "ad": "ANA_RENK",
+        "varsayilan": "signal orange (#FF4D00)",
+        "aciklama": "Objenin ana rengi"
+      },
+      {
+        "ad": "KAPAK",
+        "varsayilan": "black",
+        "aciklama": "Kapak rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Yatay, dar şeritli tasarımlar silindirde en iyi sonucu verir."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Elde",
+        "metin": "held by a hand, cropped at the wrist"
+      }
+    ]
+  },
+  {
+    "id": "mk-kargo-kutusu",
+    "baslik": "Oluklu Kargo Kutusu",
+    "kategori": "mockup",
+    "tur": "mockup",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "ambalaj",
+      "e-ticaret",
+      "karton"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/mockup/kargo-kutusu.md",
+    "prompt": "Photorealistic mockup of a corrugated shipping box in {{KUTU_RENGI}}, closed with paper tape, sitting at a three-quarter angle on a {{ZEMIN}} floor. The attached artwork is printed in one-color {{ANA_RENK}} flexo ink on the large front face, reproduced exactly, with slight ink absorption into the cardboard. Visible flute edges, subtle scuffs on the corners. Camera about 30 degrees above, three-quarter view showing the front and top. Soft overhead light, natural contact shadow. Honest, tactile e-commerce packaging shot, 2K.",
+    "ozet": "Tek renk flekso baskılı kraft kutu; e-ticaret ambalajı.",
+    "degiskenler": [
+      {
+        "ad": "KUTU_RENGI",
+        "varsayilan": "natural kraft brown",
+        "aciklama": "Karton rengi"
+      },
+      {
+        "ad": "ANA_RENK",
+        "varsayilan": "signal orange (#FF4D00)",
+        "aciklama": "Objenin ana rengi"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Tek renkli, çizgisel logolar flekso baskıda en inandırıcı sonucu verir."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Açık kutu",
+        "metin": "lid open, tissue paper inside"
+      }
+    ]
+  },
+  {
+    "id": "mk-kartvizit-yigini",
+    "baslik": "Kartvizit Yığını",
+    "kategori": "mockup",
+    "tur": "mockup",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:3",
+    "etiketler": [
+      "kartvizit",
+      "kurumsal kimlik",
+      "kırtasiye"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/mockup/kartvizit-yigini.md",
+    "prompt": "Photorealistic mockup of a neat stack of {{ADET}} business cards (85 x 55 mm) on a {{ZEMIN}} surface. The top card shows the attached design printed exactly as provided - same layout, type and colors - aligned to the card edges with a small safe margin. {{KAGIT}} stock with visible thickness along the stack edges. Top-down view rotated about 12 degrees, cards slightly offset to show depth. Single soft overhead light, subtle contact shadow. Minimal composition, the stack occupies the center third of the frame. Ultra-sharp product photography, 2K.",
+    "ozet": "Üstteki kartta tasarımın göründüğü, kalınlığı belli bir kartvizit destesi.",
+    "degiskenler": [
+      {
+        "ad": "ADET",
+        "varsayilan": "40",
+        "aciklama": "Destedeki kart sayısı"
+      },
+      {
+        "ad": "KAGIT",
+        "varsayilan": "uncoated 600 gsm cotton",
+        "aciklama": "Kağıt türü"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Ön ve arka yüzü birlikte göstermek için tasarımı yan yana iki kart olarak ekleyip `one card flipped showing the back` ekle."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Folyo baskı",
+        "metin": "logo in hot-foil gold"
+      },
+      {
+        "etiket": "Kabartma",
+        "metin": "blind debossed logo"
+      }
+    ]
+  },
+  {
+    "id": "mk-kitap-kapagi",
+    "baslik": "Ciltli Kitap",
+    "kategori": "mockup",
+    "tur": "mockup",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "4:5",
+    "etiketler": [
+      "yayın",
+      "kitap",
+      "kapak"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/mockup/kitap-kapagi.md",
+    "prompt": "Photorealistic mockup of a hardcover book standing upright, turned about 15 degrees, on a {{ZEMIN}} surface. The attached artwork is the front cover, reproduced exactly and filling the cover edge to edge, with a matte laminate finish. Visible spine thickness of {{SIRT}} with a subtle cloth texture on the spine. Eye-level view, book centered. Soft key light from the left, gentle shadow to the right. Minimal publishing product shot, 2K.",
+    "ozet": "Hafif döndürülmüş, ayakta duran ciltli kitap.",
+    "degiskenler": [
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      },
+      {
+        "ad": "SIRT",
+        "varsayilan": "3 cm",
+        "aciklama": "Sırt kalınlığı"
+      }
+    ],
+    "ipuclari": [
+      "Kapak tasarımını 2:3 oranında hazırla."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Açık sayfa",
+        "metin": "book lying open, showing the spread"
+      }
+    ]
+  },
+  {
+    "id": "mk-sticker",
+    "baslik": "Kesimli Sticker",
+    "kategori": "mockup",
+    "tur": "mockup",
+    "modeller": [
+      "Nano Banana Pro",
+      "Nano Banana 2",
+      "GPT Image"
+    ],
+    "oran": "1:1",
+    "etiketler": [
+      "sticker",
+      "merch",
+      "dijital baskı"
+    ],
+    "durum": "test-edilmedi",
+    "dosya": "stiller/mockup/sticker.md",
+    "prompt": "Photorealistic mockup of a die-cut vinyl sticker of the attached artwork, reproduced exactly with a {{KENAR}} white border following its outline. The sticker is half-peeled from its glossy backing sheet, one corner curling up and casting a soft shadow. Glossy laminate with subtle highlight streaks. Placed on a {{ZEMIN}} surface, top-down view, sticker centered. Single soft light from the upper right. Clean, playful merch product shot, 2K.",
+    "ozet": "Beyaz kenarlı, yarısı soyulmuş vinil sticker.",
+    "degiskenler": [
+      {
+        "ad": "KENAR",
+        "varsayilan": "3 mm",
+        "aciklama": "Beyaz kesim payı"
+      },
+      {
+        "ad": "ZEMIN",
+        "varsayilan": "matte black (#0A0A0A)",
+        "aciklama": "Arka plan / zemin"
+      }
+    ],
+    "ipuclari": [
+      "Şeffaf zeminli PNG kullan; aksi halde kesim çizgisi kare çıkar."
+    ],
+    "varyasyonlar": [
+      {
+        "etiket": "Laptopta",
+        "metin": "stuck on the lid of a laptop"
+      },
+      {
+        "etiket": "Holo",
+        "metin": "holographic vinyl"
+      }
+    ]
+  }
+]
